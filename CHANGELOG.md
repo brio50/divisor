@@ -7,6 +7,22 @@ All notable changes to Divisor will be documented in this file.
 > Major and Minor updates will get entries, patches may not get mentions.
 
 
+## [3.2.1] - 2026/12/26
+
+### Added
+
+- Footer: a Legal button opens a popup with a License tab (full MIT License text) and a Privacy tab covering Google Analytics cookies, GitHub Pages hosting and the numbers entered in the app
+
+- Cookie consent banner: Google Analytics loads only after the visitor accepts; the choice can be changed from the Privacy tab
+
+### Changed
+
+- LICENSE copyright years extended to 2023-2027
+
+### Fixed
+
+- Footer link list was closed with a mismatched `</div>` tag instead of `</ul>`
+
 ## [3.2.0] - 2026/03/28
 
 ### Added
