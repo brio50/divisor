@@ -11,15 +11,8 @@
   <link rel="manifest" href="%BASE_URL%manifest.json" />
   <title>Divisor</title>
 
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WJZ725QBFJ"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-WJZ725QBFJ');
-  </script>
+  <!-- Google Analytics, only after the visitor accepts it -->
+  <script defer src="/consent.js" data-analytics="G-WJZ725QBFJ" data-privacy="#privacy-pane"></script>
 
 </head>
 
@@ -60,10 +53,50 @@
 
   <footer class="footer mt-auto py-3 bg-dark">
     <ul class="nav justify-content-center">
-      <li class="nav-item"><a class="nav-link link-light" href="https://github.com/brio50/divisor/blob/main/CHANGELOG.md">Version 3.2.0</a></li>
+      <li class="nav-item"><a class="nav-link link-light" href="https://github.com/brio50/divisor/blob/main/CHANGELOG.md">Version 3.2.1</a></li>
       <li class="nav-item"><a class="nav-link link-light" href="https://github.com/brio50/divisor/issues">Development</a></li>
-    </div>
+      <li class="nav-item"><button type="button" class="nav-link link-light" data-bs-toggle="modal" data-bs-target="#legalModal">Legal</button></li>
+    </ul>
   </footer>
+
+  <div class="modal fade" id="legalModal" tabindex="-1" aria-labelledby="legalModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+      <div class="modal-content">
+        <div class="modal-header border-0 pb-2">
+          <h1 class="modal-title fs-5" id="legalModalLabel">Legal</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <ul class="nav nav-tabs px-3" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button type="button" class="nav-link active" id="license-tab" data-bs-toggle="tab" data-bs-target="#license-pane" role="tab" aria-controls="license-pane" aria-selected="true">License</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button type="button" class="nav-link" id="privacy-tab" data-bs-toggle="tab" data-bs-target="#privacy-pane" role="tab" aria-controls="privacy-pane" aria-selected="false" tabindex="-1">Privacy</button>
+          </li>
+        </ul>
+        <div class="modal-body tab-content p-4">
+          <div class="tab-pane show active" id="license-pane" role="tabpanel" aria-labelledby="license-tab" tabindex="0">
+            <p id="licenseText" class="license-text mb-0"></p>
+          </div>
+          <div class="tab-pane" id="privacy-pane" role="tabpanel" aria-labelledby="privacy-tab" tabindex="0">
+            <h2 class="fs-6 fw-semibold">Analytics</h2>
+            <p>
+              If you accept, this site uses Google Analytics to count visits. It sets cookies and sends usage data to Google.
+              <a href="https://policies.google.com/technologies/partner-sites">How Google uses this data</a>.
+            </p>
+            <p class="cookie-choices"><button type="button" class="btn btn-sm btn-outline-secondary" data-cookie-choices data-bs-dismiss="modal">Cookie choices</button></p>
+            <h2 class="fs-6 fw-semibold">Hosting</h2>
+            <p>
+              This site is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security purposes.
+              <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.
+            </p>
+            <h2 class="fs-6 fw-semibold">Your measurements</h2>
+            <p class="mb-0">The numbers typed into Divisor stay in the browser. They aren't saved or sent anywhere.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script type="module" src="/src/index.jsx"></script>
 </body>

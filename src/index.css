@@ -10,3 +10,28 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.license-text {
+  white-space: pre-line;
+}
+
+.license-text::first-line {
+  font-weight: 600;
+}
+
+/* Keep the consent banner below the footer instead of over it; the page may scroll while the banner is showing */
+body > .consent-banner {
+  position: sticky;
+  z-index: 1020; /* under the Legal popup */
+  flex-shrink: 0;
+}
+
+body:has(> .consent-banner) {
+  height: auto !important;
+  min-height: 100%;
+}
+
+/* Nothing to reopen while the consent banner is already showing */
+body:has(> .consent-banner) .cookie-choices {
+  display: none;
+}
